@@ -1,0 +1,177 @@
+{
+  "heading": "SE6_Square Roots",
+  "topics": [
+    {
+      "heading": "Square Roots",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is the square root of 81?"],
+    "options": [
+      { "text": "8" },
+      { "text": "9" },
+      { "text": "18" },
+      { "text": "27" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which of the following numbers will NOT have a perfect square root?"],
+    "options": [
+      { "text": "40000" },
+      { "text": "9000" },
+      { "text": "4900" },
+      { "text": "1600" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["How many subtractions are needed to find √121 using repeated subtraction?"],
+    "options": [
+      { "text": "9" },
+      { "text": "10" },
+      { "text": "11" },
+      { "text": "12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which of the following has a square root that is odd?"],
+    "options": [
+      { "text": "√196" },
+      { "text": "√324" },
+      { "text": "√256" },
+      { "text": "√121" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": ["What is the square root of a 4-digit number that ends in 25 likely to end in?"],
+    "options": [
+      { "text": "5" },
+      { "text": "3" },
+      { "text": "1" },
+      { "text": "0" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["How many subtractions are needed to find √49?"],
+    "options": [
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which of the following has a square root that is odd?"],
+    "options": [
+      { "text": "√64" },
+      { "text": "√36" },
+      { "text": "√81" },
+      { "text": "√144" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which of the following options represents √45?"],
+    "options": [
+      { "text": "3√3" },
+      { "text": "3√5" },
+      { "text": "5√3" },
+      { "text": "5√5" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Find the square root of 1296."],
+    "options": [
+      { "text": "32" },
+      { "text": "33" },
+      { "text": "34" },
+      { "text": "36" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["What is the smallest number by which 972 must be multiplied to obtain a perfect square? What is the square root of the result?"],
+    "options": [
+      { "text": "3, 54" },
+      { "text": "2, 44" },
+      { "text": "6, 45" },
+      { "text": "5, 48" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["What is the square root of a 4-digit number ending in 25 likely to end in?"],
+    "options": [
+      { "text": "5" },
+      { "text": "0" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["Between which two perfect squares does √1521 lie?"],
+    "options": [
+      { "text": "30² and 40²" },
+      { "text": "35 and 45" },
+      { "text": "36 and 49" },
+      { "text": "36² and 49²" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Find the smallest number by which 1080 should be multiplied to make it a perfect square."],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "5" },
+      { "text": "30" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which number should 675 be divided by to make it a perfect square?"],
+    "options": [
+      { "text": "3" },
+      { "text": "5" },
+      { "text": "9" },
+      { "text": "15" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["1600 plants are to be planted such that the number of rows equals the number of plants in each row. How many rows are there?"],
+    "options": [
+      { "text": "38" },
+      { "text": "40" },
+      { "text": "42" },
+      { "text": "44" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
